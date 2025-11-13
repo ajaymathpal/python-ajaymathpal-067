@@ -1,0 +1,5 @@
+values = input("Enter comma separated numbers: ")
+items = values.split(",")
+tup = tuple(items)
+print(items)
+print(tup)
